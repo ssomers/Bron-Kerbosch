@@ -8,8 +8,8 @@ edition = "2024"
 crossbeam = "0.8.5"
 crossbeam-channel = "0.5.17"
 fnv = "1.0.7"
-hashbrown = "0.17.1"
-rand = "0.10.3"
+hashbrown = "0.17.2"
+rand = "0.10.4"
 
 [dev-dependencies]
 proptest = "1.12.0"

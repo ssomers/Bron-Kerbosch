@@ -12,11 +12,11 @@ debug = true
 [dependencies]
 bron_kerbosch = { path="bron_kerbosch" }
 stats = { path="stats" }
-anyhow = "1.0.104"
-clap = {version = "4.6.7", features = ["cargo"]}
+anyhow = "1.0.105"
+clap = {version = "4.6.10", features = ["cargo"]}
 csv = "1.4.0"
 fnv = "1.0.7"
-hashbrown = "0.17.1"
+hashbrown = "0.17.2"
 itertools = "0.15.0"
 strum = "0.28.0"
 strum_macros = "0.28.0"
